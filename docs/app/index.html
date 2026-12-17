@@ -158,13 +158,13 @@ background:linear-gradient(160deg,rgba(20,42,72,.85),rgba(8,18,34,.92));color:va
 .ringWrap svg{flex:0 0 auto;filter:drop-shadow(0 0 12px rgba(0,230,154,.45))}
 </style></head><body>
 <div class="hud">
-<div id="iosBanner" style="display:none;margin:8px 0;padding:12px;border:1px solid rgba(0,230,154,.55);border-radius:14px;background:rgba(0,40,30,.55);font-size:14px"></div>
 <div class="sys">SYS_OK // LOCAL MCP</div>
 <header style="display:block;text-align:center">
 <img src="logo.png" alt="GameKite" style="width:92%;max-width:520px;height:auto;display:block;margin:2px auto 4px;filter:drop-shadow(0 0 14px rgba(0,220,255,.45))">
-<div class="tag">AI-POWERED CREATION ENGINE • ONE STAGE AT A TIME <span class="ver">v5.2</span><br>STAGE: 01 // INITIALIZE</div>
+<div class="tag">AI-POWERED CREATION ENGINE • ONE STAGE AT A TIME <span class="ver">v5.3</span><br>STAGE: 01 // INITIALIZE</div>
 </header>
 <div id="gkSteps"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+<div id="iosBanner" style="display:none;margin:8px 0;padding:12px;border:1px solid rgba(0,230,154,.55);border-radius:14px;background:rgba(0,40,30,.55);font-size:14px"></div>
 <div id="updateBanner" style="display:none;margin:10px 0;padding:12px 14px;border-radius:14px;background:linear-gradient(90deg,#00dcff,#00e69a);color:#03130c;font-weight:900;box-shadow:0 0 22px rgba(0,230,154,.5)"></div>
 
 
@@ -183,11 +183,12 @@ stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 46 46)"
 <button class="homeCard" onclick="showTab('plan')"><span class="ic">📋</span>MY PLAN<small>Staged plan, AutoPilot, stage progress</small></button>
 <button class="homeCard" onclick="showTab('ai')"><span class="ic">🤖</span>AI APPS<small>Detect, install or open your AI — always asks first</small></button>
 <button class="homeCard" onclick="showTab('skills')"><span class="ic">🧩</span>SKILLS<small>8 packs + 60 built-ins, no API keys</small></button>
+<button class="homeCard" onclick="showTab('team')"><span class="ic">👥</span>KITE FESTIVAL<small>Many kites, one sky — roles + token spreading</small></button>
 </div>
 <div class="sec" id="cleanupCard" style="display:none;border-color:rgba(255,179,0,.55)"><h2><b>🧹</b> / OLD DOWNLOADS</h2><div id="cleanupBody"></div></div>
 <div class="sec"><h2><b>📰</b> / NEWS</h2>
 <p class="sub" style="margin:2px 0"><b style="color:var(--ink)">🪟 Windows / PC version is coming soon</b> — the Companion cockpit on desktop, then Mac/Linux.</p>
-<p class="sub" style="margin:8px 0 2px"><b style="color:var(--ink)">🧹 New in 5.2:</b> old-download cleanup — on startup GameKite looks for older GameKite APKs/engine zips in Downloads and offers to delete them. Nothing is ever deleted without your confirm, and current versions are never touched.</p>
+<p class="sub" style="margin:8px 0 2px"><b style="color:var(--ink)">👥 New in 5.3 — KITE FESTIVAL:</b> roster ChatGPT, Claude, Freebuff, Muse, Codex, Gemini… give each a role (Lead/Builder/Artist/QA/Writer), auto-assign stages, spread tokens across platforms, daisy-chain handoffs. Open the Festival tab.</p>
 <div style="margin-top:10px"><button class="detect" onclick="checkUpdates(true)">[ CHECK FOR UPDATES ]</button> <button class="detect" onclick="scanCleanup(true)">[ 🧹 RESCAN OLD DOWNLOADS ]</button></div>
 </div>
 </div>
@@ -265,6 +266,11 @@ stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 46 46)"
 
 </div>
 
+<div class="tabpane" id="pane-team"><div class="sec"><h2><b>🪁</b> / KITE FESTIVAL — MANY KITES, ONE SKY</h2><p class="sub" style="margin:0 0 4px"><b style="color:var(--grn)">Many kites, one sky — every AI flying together.</b> One toggle splits your project across multiple AIs — roles, hub coordination, daisy-chain + parallel work, quota failover, and token spreading so no single platform burns its whole budget.</p>
+<p class="sub" style="margin:2px 0 9px">Roster your AIs, give each a role, auto-assign stages. Tokens spread across platforms — no single AI burns its whole quota. Chat AIs get a share packet; MCP agents claim/report directly. The Companion is the hub.</p>
+<div id="teamBody"></div>
+</div></div>
+
 <div class="tabpane" id="pane-videos"><div class="sec"><h2><b>07</b> / INITIATE</h2>
 <p class="sub" style="margin:2px 0 9px">Upload the GameKite zip to any AI chat and type <b style="color:var(--grn)">Initiate GameKite</b> — that's the whole prompt. The AI reads <b>GAMEKITE-BRAIN.md</b> in the zip completely first.</p>
 <div class="grid2">
@@ -289,6 +295,7 @@ stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 46 46)"
 <button id="tab-plan" onclick="showTab('plan')"><span class="tic">📋</span>Plan<span id="planBadge"></span></button>
 <button id="tab-skills" onclick="showTab('skills')"><span class="tic">🧩</span>Skills</button>
 <button id="tab-ai" onclick="showTab('ai')"><span class="tic">🤖</span>AI Apps</button>
+<button id="tab-team" onclick="showTab('team')"><span class="tic">🪁</span>Festival</button>
 <button id="tab-videos" onclick="showTab('videos')"><span class="tic">🎬</span>Videos</button>
 </nav>
 <script>
@@ -437,6 +444,7 @@ function generate(){
   packaging:['windows','mac','linux'].some(p=>platforms.has(p))?packaging:'store',assets};
  const stages=stagesFor(kind);
  plan={...spec,stagePrompts:stages.map((_,i)=>stagePrompt(i,spec)),done:stages.map(()=>false)};
+ syncTeamToPlan(true);
  localStorage.setItem('gamekite-plan',JSON.stringify(plan));
  if(window.Android)Android.setPlan(JSON.stringify(plan));
  drawPlan();
@@ -451,7 +459,7 @@ function drawPlan(scroll=true){
   `<div class="gkProg"><i style="width:${Math.round(plan.done.filter(Boolean).length/stages.length*100)}%"></i></div><div class="sub">${plan.done.filter(Boolean).length}/${stages.length} stages done · ${Math.round(plan.done.filter(Boolean).length/stages.length*100)}% ${plan.done.every(Boolean)?'🏆 COMPLETE':''}</div>`+
   `<div class="sbtns" style="margin-top:10px"><button onclick="restartStages()"  style="border-color:rgba(255,185,0,.7);color:#ffcf5c">↺ RESTART STAGES</button>`+
   `<button onclick="cancelPlan()" style="border-color:rgba(255,80,110,.7);color:#ff8fa8">✕ CANCEL — START NEW PROJECT</button></div>`+
-  stages.map((t,i)=>`<div class="stage ${plan.done[i]?'done':''}" id="stage${i}"><b>${i+1}. ${t}</b> <span class="pill" id="status${i}">${plan.done[i]?'✓ DONE':'○ WAITING'}</span>
+  stages.map((t,i)=>`<div class="stage ${plan.done[i]?'done':''}" id="stage${i}"><b>${i+1}. ${t}</b> <span class="pill" id="status${i}">${plan.done[i]?'✓ DONE':'○ WAITING'}</span>${teamOwnerChip(i)}
    <div class="sbtns"><button onclick="shareStage(${i})">Share to AI</button>
    <button onclick="copyStage(${i})">Copy prompt</button>
    <button onclick="toggleDone(${i})">${plan.done[i]?'Undo':'Done ✓'}</button></div></div>`).join('')+
@@ -630,7 +638,7 @@ function closeVideo(){
 }
 
 // ---- UPDATE CHECK (official manifest on GitHub Pages) ----
-const GK_VERSION={companion:"5.2",code:52};
+const GK_VERSION={companion:"5.3",code:53};
 const GK_MANIFEST="https://iviyst.github.io/GameKite-Engine/version.json";
 function gkUpdateDecision(manifest,myCode){
   if(!manifest||typeof manifest.companionCode!=="number")return{state:"unknown"};
@@ -679,7 +687,7 @@ function dismissUpdate(v){localStorage.setItem("gk-dismissed-update",String(v));
 // storage hides other apps' downloads until the user grants the Downloads
 // folder once (SAF) — the card explains and offers that grant.
 // GK-CLEANUP-LOGIC-START (pure functions, Node-tested)
-const GK_CUR_COMPANION=[5,2],GK_CUR_ENGINE=[5,4,0];
+const GK_CUR_COMPANION=[5,3],GK_CUR_ENGINE=[5,5,0];
 function gkVerLess(a,b){for(let i=0;i<Math.max(a.length,b.length);i++){
  const x=a[i]||0,y=b[i]||0;if(x!==y)return x<y;}return false;}
 function gkParseDownload(name){
@@ -728,7 +736,7 @@ function scanCleanup(manual){
   +gkCleanupFiles.map(f=>'<div class="stage"><b>'+esc(f.name)+'</b><div class="sub">'
     +gkFmtMB(f.size||0)+(f.modified?' · '+new Date(f.modified).toLocaleDateString():'')
     +' · '+esc(f.source||'Downloads')+'</div></div>').join('')
-  +'<p class="sub">Current versions (Companion 5.2 / Engine 5.4) are never listed or deleted.</p>'
+  +'<p class="sub">Current versions (Companion 5.3 / Engine 5.5) are never listed or deleted.</p>'
   +'<div class="sbtns"><button onclick="confirmCleanup()">🗑 Delete these '+gkCleanupFiles.length+' file(s)</button>'
   +'<button onclick="scanCleanup(true)">Rescan</button>'
   +(r.folderGranted?'':'<button onclick="askGrantFolder()">Grant Downloads folder (find more)</button>')
@@ -774,10 +782,176 @@ function askSkill(i,mode){const s=SKILL_PACKS[i];
 }
 
 
+
+// ---- KITE FESTIVAL (5.3): many kites, one sky ----
+// GK-TEAM-LOGIC-START (pure functions, Node-tested; mirror scripts/team.mjs)
+const GK_TEAM_ROLES={lead:['🧭','Lead / Architect','brain/role-lead.md','SPEC.md, PROGRESS.md, plan.json, docs/'],
+ builder:['🔨','Builder','brain/role-builder.md','src/, scripts/, server/, targets/'],
+ artist:['🎨','Artist','brain/role-artist.md','assets/, public/, brand/, ASSETS.md'],
+ qa:['🩺','QA / Repair','brain/role-qa.md','tests/ (+ verify)'],
+ writer:['✍️','Writer','brain/role-writer.md','docs/, README.md, dialogue/, lore/']};
+const GK_STAGE_ROLES={create:['lead','builder','artist','builder','builder','artist','builder','writer','builder','artist','qa'],
+ doctor:['lead','lead','builder','qa','writer'],assets:['artist','artist','artist','artist','qa']};
+function gkRoleForStage(kind,i){const l=GK_STAGE_ROLES[kind==='doctor'?'doctor':kind==='assets'?'assets':'create'];
+ return l[Math.min(i,l.length-1)];}
+function gkAssignTeam(kind,count,roster){
+ const members=(roster||[]).filter(m=>m&&m.available!==false);
+ const load={};members.forEach(m=>load[m.id]=0);const out=[];
+ for(let i=0;i<count;i++){const role=gkRoleForStage(kind,i);let pick=null;
+  for(const m of members){if(!pick){pick=m;continue;}
+   const sc=x=>(x.role===role?0:2)+load[x.id];if(sc(m)<sc(pick))pick=m;}
+  if(pick)load[pick.id]++;
+  out.push({stage:i+1,role,ownerId:pick?pick.id:null,ownerName:pick?pick.name:null});}
+ return out;}
+function gkFailover(kind,assignments,roster,unavailableId,done){
+ done=done||[];const rest=(roster||[]).filter(m=>m.id!==unavailableId&&m.available!==false);
+ const load={};rest.forEach(m=>load[m.id]=0);
+ assignments.forEach(a=>{if(a.ownerId&&a.ownerId in load)load[a.ownerId]++;});
+ return assignments.map((a,i)=>{
+  if(a.ownerId!==unavailableId||done[i])return{...a};
+  const role=a.role||gkRoleForStage(kind,i);let pick=null;
+  for(const m of rest){if(!pick){pick=m;continue;}
+   const sc=x=>(x.role===role?0:2)+load[x.id];if(sc(m)<sc(pick))pick=m;}
+  if(pick)load[pick.id]++;
+  return{...a,role,ownerId:pick?pick.id:null,ownerName:pick?pick.name:null};});}
+function gkTokenSpread(assignments,roster){
+ return (roster||[]).map(m=>({id:m.id,name:m.name,role:m.role,
+  stages:assignments.filter(a=>a.ownerId===m.id).map(a=>a.stage)}));}
+// GK-TEAM-LOGIC-END
+function teamState(){
+ if(!GK_STATE.team||typeof GK_STATE.team!=='object')
+  GK_STATE.team={enabled:false,roster:[],assignments:[]};
+ if(!Array.isArray(GK_STATE.team.roster))GK_STATE.team.roster=[];
+ if(!Array.isArray(GK_STATE.team.assignments))GK_STATE.team.assignments=[];
+ return GK_STATE.team;}
+function teamStageCount(){return plan?stagesFor(plan.kind).length:11;}
+function teamKind(){return plan?plan.kind:kind;}
+function syncTeamToPlan(reassign){
+ const t=teamState();if(!plan)return;
+ if(reassign||t.assignments.length!==teamStageCount())
+  t.assignments=gkAssignTeam(teamKind(),teamStageCount(),t.roster);
+ plan.team={enabled:!!t.enabled,roster:t.roster,assignments:t.assignments};
+ localStorage.setItem('gamekite-plan',JSON.stringify(plan));
+ if(window.Android)Android.setPlan(JSON.stringify(plan));
+ saveUi();}
+function teamOwnerChip(i){
+ const t=teamState();if(!t.enabled)return'';
+ const a=t.assignments[i];if(!a)return'';
+ const r=GK_TEAM_ROLES[a.role]||GK_TEAM_ROLES.builder;
+ return ' <span class="pill" style="border-color:rgba(0,230,154,.6)">'+r[0]+' '+
+  esc(a.ownerName||'unassigned')+' · '+esc(r[1])+'</span>';}
+function teamToggle(){
+ const t=teamState();t.enabled=!t.enabled;
+ if(t.enabled&&!t.roster.length)teamAddDetected(true);
+ syncTeamToPlan(true);renderTeam();if(plan)drawPlan(false);
+ gkToast(t.enabled?'🪁 KITE FESTIVAL ON — roster your AIs':'KITE FESTIVAL off');}
+function teamAddDetected(silent){
+ const t=teamState();let added=0;
+ const defaults=['lead','builder','artist','qa','writer','builder','artist'];
+ const add=(name)=>{const id=name.toLowerCase().replace(/\W+/g,'-');
+  if(!t.roster.some(m=>m.id===id)){
+   t.roster.push({id,name,role:defaults[t.roster.length%defaults.length],available:true});added++;}};
+ if(window.Android&&Android.detectAiApps){
+  try{JSON.parse(Android.detectAiApps()).apps.filter(a=>a.installed).forEach(a=>add(a.name));}catch(e){}}
+ if(!added&&!t.roster.length)['Claude','ChatGPT','Muse'].forEach(add);
+ if(!silent)gkToast(added?'Added '+added+' AI(s) to roster':'Roster already has your detected AIs');
+ syncTeamToPlan(true);renderTeam();}
+function teamAddManual(){
+ const el=document.getElementById('teamNewName');const name=(el.value||'').trim();
+ if(!name){gkToast('Type an AI name first');return;}
+ const t=teamState();const id=name.toLowerCase().replace(/\W+/g,'-')+'-'+Date.now()%100000;
+ t.roster.push({id,name,role:'builder',available:true});el.value='';
+ syncTeamToPlan(true);renderTeam();}
+function teamSetRole(id,role){const t=teamState();const m=t.roster.find(x=>x.id===id);
+ if(m)m.role=role;syncTeamToPlan(true);renderTeam();if(plan)drawPlan(false);}
+function teamSetAvailable(id,avail){
+ const t=teamState();const m=t.roster.find(x=>x.id===id);if(!m)return;
+ m.available=avail;
+ if(!avail){ // quota failover: unfinished stages move, done stay
+  t.assignments=gkFailover(teamKind(),t.assignments,t.roster,id,plan?plan.done:[]);
+  gkToast('⚡ '+m.name+' unavailable — stages failover-reassigned');}
+ else syncTeamToPlan(true);
+ if(plan){plan.team={enabled:!!t.enabled,roster:t.roster,assignments:t.assignments};
+  localStorage.setItem('gamekite-plan',JSON.stringify(plan));
+  if(window.Android)Android.setPlan(JSON.stringify(plan));}
+ saveUi();renderTeam();if(plan)drawPlan(false);}
+function teamRemove(id){const t=teamState();
+ t.roster=t.roster.filter(m=>m.id!==id);syncTeamToPlan(true);renderTeam();if(plan)drawPlan(false);}
+function teamAutoAssign(){syncTeamToPlan(true);renderTeam();if(plan)drawPlan(false);
+ gkToast('⚖️ Stages auto-assigned — tokens spread');}
+function teamPacket(m){
+ const t=teamState();const r=GK_TEAM_ROLES[m.role]||GK_TEAM_ROLES.builder;
+ const mine=t.assignments.filter(a=>a.ownerId===m.id);
+ const stages=plan?stagesFor(plan.kind):[];
+ return 'Initiate GameKite — KITE FESTIVAL. You are '+m.name+', role: '+r[1]+' '+r[0]+
+  (plan?' on "'+plan.name+'"':'')+'.\n'+
+  'Read GAMEKITE-BRAIN.md, then your role slice '+r[2]+' (lean context — do NOT load the whole project).\n'+
+  'Your stages: '+(mine.map(a=>a.stage).join(', ')||'(none yet — wait for assignment)')+'.\n'+
+  'File areas you may edit: '+r[3]+'. Other areas are locked to teammates — never edit them.\n'+
+  'Claim before starting (MCP: gamekite_claim_stage {stage, agent}; chat: reply "CLAIM stage N").\n'+
+  'Report with proof (MCP: gamekite_report_stage_done {stage, proof}; chat: "✓ Stage N done — proof").\n'+
+  'Lead approval gate: DONE only when Lead/user accepts proof. Quota hit? Say "QUOTA" — hub reassigns.\n\n'+
+  mine.map(a=>'===== YOUR STAGE '+a.stage+' ('+a.role+'): '+(stages[a.stage-1]||'')+' =====\n'+
+   (plan&&plan.stagePrompts?plan.stagePrompts[a.stage-1]:'(generate a plan in Build first)')).join('\n\n');}
+function teamSend(id){const m=teamState().roster.find(x=>x.id===id);if(!m)return;
+ const text=teamPacket(m);
+ if(window.Android)Android.shareText('GameKite SWARM — '+m.name+' stages',text);
+ else if(navigator.share)navigator.share({title:'GameKite SWARM — '+m.name,text}).catch(()=>{});
+ else if(navigator.clipboard){navigator.clipboard.writeText(text);gkToast('Packet copied — paste into '+m.name);}}
+function teamCopy(id){const m=teamState().roster.find(x=>x.id===id);if(!m)return;
+ const text=teamPacket(m);
+ if(window.Android&&Android.copyText){Android.copyText(text);Android.toast(m.name+' packet copied');}
+ else if(navigator.clipboard){navigator.clipboard.writeText(text);gkToast(m.name+' packet copied');}}
+function renderTeam(){
+ const el=document.getElementById('teamBody');if(!el)return;
+ const t=teamState();
+ if(t.assignments.length!==teamStageCount())
+  t.assignments=gkAssignTeam(teamKind(),teamStageCount(),t.roster);
+ const spread=gkTokenSpread(t.assignments,t.roster);
+ const max=Math.max(1,...spread.map(x=>x.stages.length));
+ const stages=plan?stagesFor(plan.kind):STAGES_GAME;
+ let h='<div class="sbtns"><button class="big" onclick="teamToggle()">'+
+  (t.enabled?'🪁 KITE FESTIVAL: ON — tap to turn off':'▶ TURN ON KITE FESTIVAL')+'</button></div>';
+ if(!t.enabled){h+='<p class="sub">Off = solo AI, classic flow. On = roster + roles + auto-assign + daisy chain + token spreading. '+
+  (window.GAMEKITE_WEB?'Web/iOS: share packets to each AI chat (browsers can\'t detect installed apps or run MCP).':'')+'</p>';
+  el.innerHTML=h;return;}
+ h+='<h3 style="margin:12px 0 6px">🤖 Roster — assign a role to each AI</h3>';
+ if(!t.roster.length)h+='<p class="sub">No AIs yet — add detected apps or type a name.</p>';
+ h+=t.roster.map(m=>{
+  const r=GK_TEAM_ROLES[m.role]||GK_TEAM_ROLES.builder;
+  const mine=spread.find(x=>x.id===m.id);
+  return '<div class="stage'+(m.available===false?'':' done')+'"><b>'+r[0]+' '+esc(m.name)+'</b> '+
+   '<span class="pill">'+(m.available===false?'⚡ quota / unavailable':'● available')+'</span>'+
+   '<div class="sub">Stages: '+((mine&&mine.stages.join(', '))||'—')+' · edits: '+esc(r[3])+'</div>'+
+   '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px">'+
+   '<select onchange="teamSetRole(\''+m.id+'\',this.value)" style="flex:1;min-width:150px">'+
+   Object.entries(GK_TEAM_ROLES).map(([k,v])=>'<option value="'+k+'"'+(k===m.role?' selected':'')+'>'+v[0]+' '+v[1]+'</option>').join('')+'</select>'+
+   '<button class="detect" onclick="teamSend(\''+m.id+'\')">📤 Send my stages</button>'+
+   '<button class="detect" onclick="teamCopy(\''+m.id+'\')">Copy packet</button>'+
+   '<button class="detect" onclick="teamSetAvailable(\''+m.id+'\','+(m.available===false)+')">'+
+   (m.available===false?'Back online':'Quota hit')+'</button>'+
+   '<button class="detect" onclick="teamRemove(\''+m.id+'\')">✕</button></div></div>';}).join('');
+ h+='<div style="display:flex;gap:8px;margin-top:10px"><input id="teamNewName" placeholder="Add AI by name (e.g. Gemini)" style="flex:1">'+
+  '<button class="detect" onclick="teamAddManual()">+ Add</button></div>'+
+  '<div class="sbtns"><button onclick="teamAddDetected(false)">🤖 Add detected AI apps</button>'+
+  '<button onclick="teamAutoAssign()">⚖️ AUTO-ASSIGN STAGES</button></div>';
+ h+='<h3 style="margin:14px 0 6px">⚖️ Token-spread meter (stages per AI)</h3>'+
+  (spread.length?spread.map(x=>'<div class="sub" style="margin:4px 0"><b style="color:var(--ink)">'+esc(x.name)+'</b> — '+
+   x.stages.length+' stage(s)<div class="gkProg"><i style="width:'+Math.round(x.stages.length/max*100)+'%"></i></div></div>').join('')
+   :'<p class="sub">Add AIs to see the spread.</p>');
+ h+='<h3 style="margin:14px 0 6px">🔗 Daisy chain (stage order → owner)</h3>'+
+  t.assignments.map((a,i)=>{const r=GK_TEAM_ROLES[a.role]||GK_TEAM_ROLES.builder;
+   return '<div class="sub" style="padding:4px 0;border-bottom:1px solid rgba(90,140,190,.18)">'+
+   (plan&&plan.done[i]?'✓':'○')+' <b style="color:var(--ink)">Stage '+a.stage+': '+esc(stages[i]||'')+'</b> → '+
+   r[0]+' '+esc(a.ownerName||'unassigned')+' <span class="pill">'+esc(r[1])+'</span></div>';}).join('');
+ h+='<p class="sub" style="margin-top:10px">Rules: claim before starting · edit only your file areas · proof + Lead approval = DONE · quota → failover. '+
+  (plan?'':'Generate a plan in Build to attach assignments to it.')+'</p>';
+ el.innerHTML=h;saveUi();}
+
 // ---- 5.1 TABBED NAVIGATION + PERSISTENT STATE ----
 // One state object, persisted. Switching tabs only toggles pane
 // visibility — selections, inputs and the plan are never rebuilt or lost.
-const GK_TABS=['home','build','plan','skills','ai','videos'];
+const GK_TABS=['home','build','plan','skills','ai','team','videos'];
 let GK_STATE={tab:'home',buildStep:1,kind:'game',platforms:['android-phone'],
  packaging:'portable',assets:'mix',fields:{}};
 try{const s=JSON.parse(localStorage.getItem('gamekite-ui-state'));
@@ -811,6 +985,7 @@ function showTab(name){
  if(name!=='videos'){const v=document.getElementById('player');
   if(v&&v.pause&&!v.paused)v.pause();}
  if(name==='ai')scanAiApps();
+ if(name==='team')renderTeam();
  updateBadge();updateHome();saveUi();
  try{history.replaceState(null,'','#'+name)}catch(e){}
  window.scrollTo(0,0);
@@ -870,7 +1045,7 @@ for(const id of ['name','type','theme','money','engine','genre']){
  if(el){el.addEventListener('input',saveUi);el.addEventListener('change',saveUi);}}
 showBuildStep(GK_STATE.buildStep||1);
 showTab((location.hash||'').replace('#','')||GK_STATE.tab||'home');
-try{plan=JSON.parse(localStorage.getItem('gamekite-plan'));if(plan&&window.Android)Android.setPlan(JSON.stringify(plan));drawPlan(false);updateBadge();updateHome()}catch(e){}
+try{plan=JSON.parse(localStorage.getItem('gamekite-plan'));if(plan&&plan.team&&plan.team.roster&&plan.team.roster.length)GK_STATE.team=plan.team;if(plan&&window.Android)Android.setPlan(JSON.stringify(plan));drawPlan(false);updateBadge();updateHome()}catch(e){}
 if(window.Android){let tries=0;const poll=()=>{const s=JSON.parse(Android.serverInfo());
  if(s.running){document.getElementById('mcpState').textContent='ONLINE';
   document.getElementById('serverInfo').textContent='mcp://127.0.0.1:8765/mcp (LOCAL HOST)'}

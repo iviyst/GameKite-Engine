@@ -1,9 +1,9 @@
 {
-  "engine": "5.4.0",
-  "companion": "5.2",
-  "companionCode": 52,
-  "apk": "Gamekite5-2.apk",
+  "engine": "5.5.0",
+  "companion": "5.3",
+  "companionCode": 53,
+  "apk": "Gamekite5-3.apk",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "Old-download cleanup: Companion 5.2 finds older GameKite APKs/engine zips in Downloads on startup and offers confirm-first deletion (current versions never touched)",
+  "notes": "KITE FESTIVAL: many kites, one sky \u2014 split your project across multiple AIs with roles, hub coordination, daisy-chain/parallel work, quota failover and token spreading",
   "released": "2026-12-17"
 }

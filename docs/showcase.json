@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "example": true,
+      "title": "Your Project Here",
+      "type": "Game",
+      "description": "EXAMPLE card — this is what your showcase entry will look like. Built something with GameKite? Submit it and take this spot.",
+      "link": "https://github.com/iviyst/GameKite-Engine/issues/new?template=showcase.yml",
+      "image": "",
+      "builtWith": "GameKite + your favorite AI",
+      "author": "you"
+    }
+  ]
+}

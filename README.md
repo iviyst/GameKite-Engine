@@ -139,3 +139,23 @@ isn't official: delete it and download again from the links above.**
 
 Proprietary — © 2026 Chris (iviyst). All rights reserved. See [LICENSE](LICENSE).
 Engine source is private; this repo hosts the website, iOS web app, and docs.
+
+## 🎬 Watch the ad
+
+The GameKite advertisement — glitch, code rain, game mockups and
+stage-flipping AutoPilot: **https://iviyst.github.io/GameKite-Engine/#ad**
+(downloadable MP4 from the v4.9 Release assets). Share it anywhere —
+the page has pre-written share buttons.
+
+## 🪁 Community Showcase
+
+Built a game, app, or software with GameKite? Show it off on the
+[showcase wall](https://iviyst.github.io/GameKite-Engine/#showcase):
+
+1. [Submit your project](https://github.com/iviyst/GameKite-Engine/issues/new?template=showcase.yml)
+   — name, type (game/app/software), link, screenshot or video,
+   description, and what you built it with.
+2. Entries are reviewed (moderation keeps spam and copycat projects out).
+3. Approved entries are added to `docs/showcase.json` and appear on the wall.
+4. Comments and feedback: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
+

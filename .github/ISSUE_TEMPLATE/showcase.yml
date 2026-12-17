@@ -1,0 +1,60 @@
+name: Community Showcase submission
+description: Show off a game, app, or software you built with GameKite
+title: "[Showcase] "
+labels: ["showcase"]
+body:
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+      placeholder: "e.g. Skybound Bakery"
+    validations:
+      required: true
+  - type: dropdown
+    id: project-type
+    attributes:
+      label: Project type
+      options:
+        - Game
+        - App
+        - Software
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Project link
+      description: Play / download / store / website URL
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: Screenshot or video URL
+      description: Direct link to a screenshot image or a video (YouTube, etc.)
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What is it? What makes it fun or useful?
+    validations:
+      required: true
+  - type: input
+    id: built-with
+    attributes:
+      label: Built with
+      description: Engine/framework and AI you used (e.g. Godot + Claude, Flutter + ChatGPT)
+      placeholder: "e.g. Godot + Claude"
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - label: I built this (or have rights to submit it) and give GameKite permission to feature it on the showcase page with credit.
+          required: true

@@ -1,4 +1,4 @@
-<p align="center"><b>🪁 GameKite</b></p>
+<p align="center"><img src="docs/assets/gamekite-logo.svg" alt="GameKite" width="520"></p>
 
 <p align="center"><b>Describe it. Stage it. Ship it.</b></p>
 
@@ -14,13 +14,62 @@ builds and verifies one stage at a time. No giant sloppy prompt.
 
 > Upload the engine to any AI chat and type: **`Initiate GameKite`**
 
-🌐 **Website:** https://iviyst.github.io/GameKite-Engine/ (live once GitHub
-Pages is enabled) · 📱 **iPhone/iPad web app:**
+🌐 **Website:** https://iviyst.github.io/GameKite-Engine/ · 📱 **iPhone/iPad web app:**
 https://iviyst.github.io/GameKite-Engine/app/ — open in Safari, Share →
 Add to Home Screen.
 
 📸 **Screenshots:** see the [website gallery](https://iviyst.github.io/GameKite-Engine/#screenshots) — emulated UI renders of the real Companion screens.
 <p align="center"><i>Emulated UI renders of the real Companion screens.</i></p>
+
+## About GameKite
+
+**Your AI is smart. GameKite makes it a builder.**
+
+GameKite is an AI-powered creation engine created by **Chris (iviyst)**. It
+turns any AI chat — ChatGPT, Claude, Muse, Codex, Freebuff — into a full
+build team for **games, apps, and software**. You describe what you want;
+GameKite interviews you like a producer, writes the plan, and your AI builds
+it, one verified stage at a time.
+
+**Why stages, not one giant prompt?** Because one giant prompt makes a sloppy
+game — something that *looks* finished and falls apart when you touch it.
+GameKite breaks every project into **11 focused stages** (spec → setup →
+map/screens → core loop → saving → UI → systems → progression → monetization
+→ polish → QA + publish). Each stage is built properly, playtested against
+acceptance checks, and reported done **with proof** before the next begins.
+
+**Who it's for:** anyone with an idea and an AI — first-time creators, indie
+devs moving faster, tinkerers building the thing they always wished existed.
+If you can describe it, you can stage it. If you can stage it, you can ship it.
+
+- 🎮 **Games, apps & software** — 13 genre blueprints (FPS to horror to idle
+  clicker) plus app categories; Roblox, Godot (incl. mobile), Unity, Unreal,
+  web; Flutter, React Native, Kotlin, Swift, Tauri, Electron. Android,
+  iPhone/iPad, Windows, Mac, Linux, web — portable or installer.
+- 📱 **Your phone is the cockpit** — the Companion app (Android + installable
+  iOS web app) runs the interview and plan; **AutoPilot** drives the build
+  while stages flip WAITING → RUNNING → ✓ DONE live, with proof.
+- 🤖 **Detects. Asks. Opens.** — finds your AI apps, shows what's open, asks
+  before opening anything, offers installs when missing — and **chat-only
+  mode** runs everything with zero installs.
+- 🎨 **Original by design** — "like X" means mechanics and feel, then a fresh
+  name, maps, art, and music. Free/CC0 assets with licenses recorded. Free
+  tools only.
+- 🪁 **Honest by default** — no fake automation; DONE means the AI reported
+  real proof, and limits are stated plainly.
+
+Created by **Chris (iviyst)** — built one stage at a time, exactly the way
+GameKite builds everything else.
+
+## 📰 News
+
+### 🖥️ Windows / PC version coming soon
+
+A **Windows / PC Companion** is planned next — the same cockpit on your
+computer: staged plans, AI-app detection, and AutoPilot driving the build.
+Mac and Linux are planned after Windows. No release date yet; we'd rather
+ship it right than ship it rushed. Until then, PC builders can use the engine
+zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Highlights
 

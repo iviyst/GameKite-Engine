@@ -1,5 +1,5 @@
-name: Business inquiry — investment, sponsorship, licensing, partnership, or buyout
-description: AI companies and others interested in investing in, sponsoring, licensing, partnering with, or acquiring GameKite
+name: Business inquiry — sponsorship, licensing, partnership, or buyout
+description: Companies interested in sponsoring, licensing, partnering with, or acquiring GameKite
 title: "[Business] "
 labels: ["business-inquiry"]
 body:
@@ -22,7 +22,7 @@ body:
     id: role
     attributes:
       label: Your role
-      placeholder: "e.g. Head of Partnerships, CEO, Investor Relations"
+      placeholder: "e.g. Head of Partnerships, CEO, Business Development"
     validations:
       required: true
   - type: input
@@ -45,7 +45,6 @@ body:
     attributes:
       label: Interest type
       options:
-        - Investment (AI company)
         - Sponsorship / Donation (company sponsor)
         - Licensing
         - Partnership
@@ -56,7 +55,7 @@ body:
   - type: dropdown
     id: range
     attributes:
-      label: Investment / sponsorship range (optional)
+      label: Sponsorship range (optional)
       description: Optional ballpark only — no confidential terms. Skip if you'd rather discuss privately.
       options:
         - Prefer to discuss privately

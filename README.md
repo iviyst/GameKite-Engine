@@ -211,17 +211,27 @@ Linux). Supporters will be celebrated on a public **thank-you wall** on the
 [website](https://iviyst.github.io/GameKite-Engine/#support). Thank you for
 even considering it. 🙏
 
-## 🏢 Contact / Business — licensing, partnership, or buyout
+## 🏢 Contact / Business — invest, sponsor, license, partner, or buyout
 
-Companies interested in **licensing** GameKite, a **partnership**, or a
-**total buyout / acquisition**:
+**AI companies: invest in GameKite.** GameKite turns any AI into a staged
+build team for games, apps, and software. We're open to:
+
+- 💼 **Investment (AI company)** — back the engine that makes your AI a builder
+- 🏆 **Sponsorship / Donation (company sponsor)** — logo placement + a place
+  on the thank-you wall when donations launch
+- 📜 **Licensing** — GameKite for your platform
+- 🤝 **Partnership** — distribution, integrations, co-marketing
+- 🏁 **Total buyout / acquisition**
+- ❓ **Other**
 
 1. Open a [business inquiry](https://github.com/iviyst/GameKite-Engine/issues/new?template=business-inquiry.yml)
-   (company, contact, interest type: license / partnership / buyout / other,
-   message).
-2. ⚠️ That form opens a **public** issue — no confidential terms, valuations,
-   or private contact details, please. Chris replies with a private channel.
+   — company, your role, contact email, company website, interest type,
+   optional investment/sponsorship range, and message.
+2. ⚠️ That form opens a **public** issue (including the contact email you
+   enter) — no confidential terms, valuations, or financials, please. Chris
+   replies with a private channel to continue confidentially.
 3. General questions: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
 
 GameKite is run by one person, so please allow a few days for a reply.
-Serious licensing, partnership, and buyout inquiries get priority.
+Serious investment, sponsorship, licensing, partnership, and buyout
+inquiries get priority.

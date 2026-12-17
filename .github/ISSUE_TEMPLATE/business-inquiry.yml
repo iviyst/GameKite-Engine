@@ -1,5 +1,5 @@
-name: Business inquiry — licensing, partnership, or buyout
-description: Companies interested in licensing GameKite, partnering, or a total buyout/acquisition
+name: Business inquiry — investment, sponsorship, licensing, partnership, or buyout
+description: AI companies and others interested in investing in, sponsoring, licensing, partnering with, or acquiring GameKite
 title: "[Business] "
 labels: ["business-inquiry"]
 body:
@@ -7,35 +7,66 @@ body:
     attributes:
       value: |
         ⚠️ **This is a PUBLIC issue.** Do not post confidential terms,
-        valuations, financials, or private contact details you don't want
-        public. Introduce your company and what you're interested in —
-        Chris will reply with a private channel to continue the conversation.
+        valuations, financials, or anything you don't want public — including
+        the contact email below, which will be visible to everyone. Introduce
+        your company and what you're interested in; Chris will reply with a
+        private channel to continue the conversation confidentially.
   - type: input
     id: company
     attributes:
       label: Company
-      placeholder: "Company name (and website, if public)"
+      placeholder: "Company name"
     validations:
       required: true
   - type: input
-    id: contact
+    id: role
     attributes:
-      label: Contact
-      description: Your name and role. No private emails/phone numbers — Chris replies here with a private channel.
-      placeholder: "e.g. Alex, Head of Partnerships"
+      label: Your role
+      placeholder: "e.g. Head of Partnerships, CEO, Investor Relations"
     validations:
       required: true
+  - type: input
+    id: contact-email
+    attributes:
+      label: Contact email
+      description: ⚠️ This issue is public, so this email will be publicly visible. Use a business contact email you're comfortable sharing, or write "reply here" and Chris will provide a private channel.
+      placeholder: "you@company.com"
+    validations:
+      required: true
+  - type: input
+    id: company-website
+    attributes:
+      label: Company website
+      placeholder: "https://"
+    validations:
+      required: false
   - type: dropdown
     id: interest-type
     attributes:
       label: Interest type
       options:
+        - Investment (AI company)
+        - Sponsorship / Donation (company sponsor)
         - Licensing
         - Partnership
-        - Buyout / acquisition
+        - Total buyout / acquisition
         - Other
     validations:
       required: true
+  - type: dropdown
+    id: range
+    attributes:
+      label: Investment / sponsorship range (optional)
+      description: Optional ballpark only — no confidential terms. Skip if you'd rather discuss privately.
+      options:
+        - Prefer to discuss privately
+        - Under $10k
+        - $10k – $50k
+        - $50k – $250k
+        - $250k – $1M
+        - $1M+
+    validations:
+      required: false
   - type: textarea
     id: message
     attributes:
@@ -45,9 +76,9 @@ body:
     validations:
       required: true
   - type: checkboxes
-    id: public-warning
+    id: confidentiality
     attributes:
-      label: Acknowledgement
+      label: Confidentiality note
       options:
-        - label: I understand this issue is public and I have not included confidential terms or private contact details.
+        - label: I understand this issue is public, I have not included confidential terms, and detailed discussion will move to a private channel Chris provides.
           required: true

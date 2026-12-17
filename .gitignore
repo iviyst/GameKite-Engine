@@ -1,0 +1,13 @@
+node_modules/
+server/node_modules/
+dist/
+*.keystore
+*.jks
+*.idsig
+.env
+.env.*
+!.env.example
+signing/
+*.apk
+*.mp4
+.DS_Store

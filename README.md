@@ -108,6 +108,27 @@ package deployed behind HTTPS/WSS.
 
 ---
 
+## 🔐 Official downloads & integrity
+
+GameKite is distributed from exactly two places:
+**[github.com/iviyst/GameKite-Engine](https://github.com/iviyst/GameKite-Engine)**
+and **[iviyst.github.io/GameKite-Engine](https://iviyst.github.io/GameKite-Engine/)**.
+Anywhere else is not us. Verify downloads against these SHA-256 checksums
+(also in [`SHA256SUMS.txt`](SHA256SUMS.txt)):
+
+| File | SHA-256 |
+|---|---|
+| `Gamekite4-8.apk` | `74999f3deaa48e3697c21a7a80e83e00913e3658329fc4446a752a1ea5a206e1` |
+| `GameKite_Engine_v4.9_iOS_PWA.zip` | `cd93c695e034648f5361b8c62262bf02a5acde2fb23c6ba69a54a498a0320eda` |
+
+**How to verify** — Windows: `certutil -hashfile Gamekite4-8.apk SHA256` ·
+Mac/Linux: `shasum -a 256 Gamekite4-8.apk`
+
+The Android app is signed, and Android refuses updates whose signature
+doesn't match the installed app's certificate — a tampered APK can't silently
+replace your real GameKite. **If a hash differs, the file was modified or
+isn't official: delete it and download again from the links above.**
+
 ## License
 
 Proprietary — © 2026 Chris (iviyst). All rights reserved. See [LICENSE](LICENSE).

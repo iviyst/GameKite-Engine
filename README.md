@@ -179,25 +179,25 @@ Built a game, app, or software with GameKite? Show it off on the
 3. Approved entries are added to `docs/showcase.json` and appear on the wall.
 4. Comments and feedback: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
 
-## 💖 Support — Fuel the kite
+## 💖 Support — Fuel the kite (donations coming soon)
 
 GameKite is free, built by one person, and kept flying by the people who use
-it. If GameKite helped you ship something, a donation is the ultimate
-thank-you:
+it. Donations aren't set up yet — but they're coming:
 
-- 💖 **GitHub Sponsors:** https://github.com/sponsors/iviyst
-  *(being switched on by Chris — if the page isn't live yet, check back soon)*
+- 💖 GitHub Sponsors — coming soon
 - ☕ Ko-fi — coming soon
 - 🧋 Buy Me a Coffee — coming soon
 - 💳 PayPal — coming soon
 
-**What donations fund:** development (engine features, blueprints, skills,
-Companion updates), videos (ads, tutorials, showcase films), hosting (site,
-web app, downloads), and the upcoming Windows version (then Mac & Linux).
+⭐ **Star / watch this repo** to get notified the moment donations open:
+https://github.com/iviyst/GameKite-Engine
 
-Supporters will be celebrated on a public **thank-you wall** on the
-[website](https://iviyst.github.io/GameKite-Engine/#support) — your name or
-handle flying with the kite. Every contribution earns its place. Thank you. 🙏
+**What donations will fund:** development (engine features, blueprints,
+skills, Companion updates), videos (ads, tutorials, showcase films), hosting
+(site, web app, downloads), and the upcoming Windows version (then Mac &
+Linux). Supporters will be celebrated on a public **thank-you wall** on the
+[website](https://iviyst.github.io/GameKite-Engine/#support). Thank you for
+even considering it. 🙏
 
 ## 🏢 Contact / Business — licensing, partnership, or buyout
 

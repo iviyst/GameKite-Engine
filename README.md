@@ -99,7 +99,7 @@ zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Quick start
 
-1. **Android:** install `Gamekite4-8.apk` from
+1. **Android:** install `Gamekite4-9.apk` from
    [Releases](https://github.com/iviyst/GameKite-Engine/releases), open it,
    build your plan, tap AutoPilot / Share to AI.
 2. **iPhone/iPad:** install the [web app](https://iviyst.github.io/GameKite-Engine/app/)
@@ -124,11 +124,11 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 
 | File | SHA-256 |
 |---|---|
-| `Gamekite4-8.apk` | `74999f3deaa48e3697c21a7a80e83e00913e3658329fc4446a752a1ea5a206e1` |
-| `GameKite_Engine_v4.9_iOS_PWA.zip` | `cd93c695e034648f5361b8c62262bf02a5acde2fb23c6ba69a54a498a0320eda` |
+| `Gamekite4-9.apk` | `26c944e1864219a9a882620fd9d54ce2718aa55626656f74e8409d627bc1ee7a` |
+| `GameKite_Engine_v5.0_Update_Check.zip` | `2aae5d4ce231b0d3abf83e05ef493c4bcd9463b946a640ac1f904fccbd469b9d` |
 
-**How to verify** — Windows: `certutil -hashfile Gamekite4-8.apk SHA256` ·
-Mac/Linux: `shasum -a 256 Gamekite4-8.apk`
+**How to verify** — Windows: `certutil -hashfile Gamekite4-9.apk SHA256` ·
+Mac/Linux: `shasum -a 256 Gamekite4-9.apk`
 
 The Android app is signed, and Android refuses updates whose signature
 doesn't match the installed app's certificate — a tampered APK can't silently

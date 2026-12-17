@@ -1,0 +1,9 @@
+{
+  "engine": "5.0.0",
+  "companion": "4.9",
+  "companionCode": 49,
+  "apk": "Gamekite4-9.apk",
+  "download": "https://iviyst.github.io/GameKite-Engine/#download",
+  "notes": "Update detection: Companion + engine check for new versions",
+  "released": "2026-12-17"
+}

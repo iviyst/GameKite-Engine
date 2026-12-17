@@ -1,9 +1,9 @@
 {
-  "engine": "5.0.0",
-  "companion": "4.9",
-  "companionCode": 49,
-  "apk": "Gamekite4-9.apk",
+  "engine": "5.1.0",
+  "companion": "5.0",
+  "companionCode": 50,
+  "apk": "Gamekite5-0.apk",
   "download": "https://iviyst.github.io/GameKite-Engine/#download",
-  "notes": "Update detection: Companion + engine check for new versions",
+  "notes": "Skills Catalog (8 packs + 60 built-ins, no API keys), Project Doctor repair/modify existing projects, Asset Studio, electrifying UI overhaul",
   "released": "2026-12-17"
 }

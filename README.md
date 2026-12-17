@@ -3,7 +3,7 @@
 <p align="center"><b>Describe it. Stage it. Ship it.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-4.9-00dcff">
+<img alt="Version" src="https://img.shields.io/badge/version-5.1-00dcff">
 <img alt="Platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20Mac%20%C2%B7%20Linux%20%C2%B7%20Web-00e69a">
 <img alt="Free tools" src="https://img.shields.io/badge/free%20%26%20open--source%20tools-ffb900">
 </p>
@@ -69,6 +69,21 @@ GameKite builds everything else.
 
 ## 📰 News
 
+### ⚡ Engine 5.1 + Companion 5.0 — Skills Catalog, Project Doctor, Asset Studio
+
+- 🧩 **Skills Catalog** — 8 skill packs + 60 built-in skills, installable on
+  demand with **no API keys** and no paid services; GameKite shows the exact
+  command and license before installing anything.
+- 🩺 **Project Doctor** — bring an existing project (zip, repo, or folder):
+  diagnose first, checkpoint, then repair, modify, add features, reskin, port,
+  or optimize in verified stages without breaking saves or working features.
+- 🎨 **Asset Studio** — style-locked asset sets: preview, approve, then
+  generate a matching set with a license table for every piece.
+- ⚡ **Electrifying UI overhaul** — Companion 5.0 (`Gamekite5-0.apk`) gets a
+  full electrifying UI overhaul, sharper and faster on your phone.
+- 📦 Engine zip: `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` (see
+  integrity checksums below).
+
 ### 🖥️ Windows / PC version coming soon
 
 A **Windows / PC Companion** is planned next — the same cockpit on your
@@ -78,6 +93,11 @@ ship it right than ship it rushed. Until then, PC builders can use the engine
 zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Highlights
+
+- 🧩 **Skills Catalog (5.1)** — 8 packs + 60 built-ins, no API keys
+- 🩺 **Project Doctor (5.1)** — repair/modify existing projects in verified stages
+- 🎨 **Asset Studio (5.1)** — style-locked asset sets with license table
+- ⚡ **Companion 5.0** — electrifying UI overhaul
 
 - 🪁 **11 staged prompts** — spec → setup → screens/map → core loop → saving →
   UI → integrations → progression → monetization → polish → QA + publish,
@@ -99,7 +119,7 @@ zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Quick start
 
-1. **Android:** install `Gamekite4-9.apk` from
+1. **Android:** install `Gamekite5-0.apk` from
    [Releases](https://github.com/iviyst/GameKite-Engine/releases), open it,
    build your plan, tap AutoPilot / Share to AI.
 2. **iPhone/iPad:** install the [web app](https://iviyst.github.io/GameKite-Engine/app/)
@@ -124,11 +144,11 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 
 | File | SHA-256 |
 |---|---|
-| `Gamekite4-9.apk` | `26c944e1864219a9a882620fd9d54ce2718aa55626656f74e8409d627bc1ee7a` |
-| `GameKite_Engine_v5.0_Update_Check.zip` | `2aae5d4ce231b0d3abf83e05ef493c4bcd9463b946a640ac1f904fccbd469b9d` |
+| `Gamekite5-0.apk` | `5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916` |
+| `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` | `bd8a2fe35e33071cc8734aa02c2c43bcb4c4aaaf030cbaa00df6ce198e2650df` |
 
-**How to verify** — Windows: `certutil -hashfile Gamekite4-9.apk SHA256` ·
-Mac/Linux: `shasum -a 256 Gamekite4-9.apk`
+**How to verify** — Windows: `certutil -hashfile Gamekite5-0.apk SHA256` ·
+Mac/Linux: `shasum -a 256 Gamekite5-0.apk`
 
 The Android app is signed, and Android refuses updates whose signature
 doesn't match the installed app's certificate — a tampered APK can't silently
@@ -144,7 +164,7 @@ Engine source is private; this repo hosts the website, iOS web app, and docs.
 
 The GameKite advertisement — glitch, code rain, game mockups and
 stage-flipping AutoPilot: **https://iviyst.github.io/GameKite-Engine/#ad**
-(downloadable MP4 from the v4.9 Release assets). Share it anywhere —
+(downloadable MP4 from the Release assets). Share it anywhere —
 the page has pre-written share buttons.
 
 ## 🪁 Community Showcase

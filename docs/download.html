@@ -121,13 +121,13 @@ footer .foot-links a{margin:0 8px}
 <section id="download" class="reveal">
   <h2><span class="k">Download</span>Get GameKite</h2>
   <div class="panel">
-    <p><b>Android Companion:</b> <code class="inline">Gamekite5-1.apk</code> — installs over earlier
+    <p><b>Android Companion:</b> <code class="inline">Gamekite5-2.apk</code> — installs over earlier
     versions, keeps your plan. Grab it from the
     <a href="https://github.com/iviyst/GameKite-Engine/releases" style="color:var(--cyan)">GitHub Releases</a>
     page (APK + full engine zip with intro/tutorial videos inside).</p>
-    <p><b>Engine 5.3:</b> <code class="inline">GameKite_Engine_v5.3_Brain.zip</code> — Tabbed Companion UI, Skills Catalog, Project Doctor, and Asset Studio inside. Clone or download this repo, or take the release zip. Then upload it to your
+    <p><b>Engine 5.4:</b> <code class="inline">GameKite_Engine_v5.4_Cleanup.zip</code> — Tabbed Companion UI, Skills Catalog, Project Doctor, and Asset Studio inside. Clone or download this repo, or take the release zip. Then upload it to your
     AI chat and type <code class="inline">Initiate GameKite</code>.</p>
-    <p>🧠 <b>New in 5.3 — GAMEKITE-BRAIN.md:</b> one-file digest at the zip root (protocol, interview, 11 stages + Doctor/Asset, rules, skills map, 13 blueprints, routing). On <b>Initiate GameKite</b> the AI reads it completely first, so it loads the full protocol in one read instead of skimming the zip. Companion unchanged (5.1).</p>
+    <p>🧹 <b>New in 5.4 — old-download cleanup:</b> Companion 5.2 scans on startup for older GameKite APKs/engine zips in Downloads and offers confirm-first deletion (Android consent dialog included; current versions never touched, nothing auto-deletes). Plus GAMEKITE-BRAIN.md from 5.3: the one-file digest the AI reads completely first on <b>Initiate GameKite</b>.</p>
     <p><b>Desktop:</b> <code class="inline">npm install &amp;&amp; npm run create</code> runs the same
     interview in your terminal for any engine or framework.</p>
   </div>
@@ -142,13 +142,13 @@ footer .foot-links a{margin:0 8px}
  Anywhere else is not us. Verify your download against these SHA-256 checksums
  (also in <code class="inline">SHA256SUMS.txt</code> in the repo):</p>
  <div class="panel">
-  <p><b>Gamekite5-1.apk</b><br><code class="inline" style="word-break:break-all">5bb89a2b3ad257492e64b3ac67ef505ae3ca69c8999dd75d88a02632d8d885cd</code></p>
-  <p><b>GameKite_Engine_v5.3_Brain.zip</b><br><code class="inline" style="word-break:break-all">ac2853e19ac0789795fc06f79991d1e682f645eef29bff7d4aa77cd2519c1be1</code></p>
+  <p><b>Gamekite5-2.apk</b><br><code class="inline" style="word-break:break-all">2e1a37ecce163eae16a4a048e734c26a0a46336b780ce0898fe47e61360b42ed</code></p>
+  <p><b>GameKite_Engine_v5.4_Cleanup.zip</b><br><code class="inline" style="word-break:break-all">0cde6d3f597f47b5f51e69d82e294e5226ff23c95d5eae9a55f433c4294cca2b</code></p>
   <p><b>How to verify:</b><br>
-  Windows: <code class="inline">certutil -hashfile Gamekite5-1.apk SHA256</code><br>
-  Mac / Linux: <code class="inline">shasum -a 256 Gamekite5-1.apk</code></p>
+  Windows: <code class="inline">certutil -hashfile Gamekite5-2.apk SHA256</code><br>
+  Mac / Linux: <code class="inline">shasum -a 256 Gamekite5-2.apk</code></p>
   <p><a href="https://www.virustotal.com/gui/file/5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916" target="_blank" rel="noopener" style="display:inline-block;padding:10px 16px;border:1px solid rgba(0,230,154,.65);border-radius:999px;color:var(--grn);font-weight:700;text-decoration:none;box-shadow:0 0 18px rgba(0,230,154,.25)">🛡️ VirusTotal (previous APK Gamekite5-0.apk): 0/66 — no security vendors flagged it</a><br>
-  <small>Gamekite5-0.apk scanned 2026-12-17; the new Gamekite5-1.apk scan is pending — not yet scanned. Same signing key, same app. The engine zip is not uploaded to VirusTotal to protect the private source — its SHA-256 above is published so anyone can verify their copy byte-for-byte.</small></p>
+  <small>Gamekite5-0.apk scanned 2026-12-17; the new Gamekite5-2.apk scan is pending — not yet scanned. Same signing key, same app. The engine zip is not uploaded to VirusTotal to protect the private source — its SHA-256 above is published so anyone can verify their copy byte-for-byte.</small></p>
   <p>The Android app is also signed: Android refuses updates whose signature
   doesn't match the installed app's certificate, so a tampered APK can't
   silently replace your real GameKite. <b>If a hash differs, the file was
@@ -174,7 +174,7 @@ footer .foot-links a{margin:0 8px}
 <section id="version" class="reveal">
  <h2><span class="k">Updates</span>Current version</h2>
  <div class="panel">
-  <p id="gkVersion">Engine <b>5.3.0</b> · Companion <b>5.1</b> (<code class="inline">Gamekite5-1.apk</code>)</p>
+  <p id="gkVersion">Engine <b>5.4.0</b> · Companion <b>5.2</b> (<code class="inline">Gamekite5-2.apk</code>)</p>
   <p>GameKite checks for updates automatically: the Companion and web app check on open
   (or tap <b>Check for updates</b>), and your AI checks the official manifest when you type
   <code class="inline">Initiate GameKite</code>. Manifest:

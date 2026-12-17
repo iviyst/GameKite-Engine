@@ -145,7 +145,7 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 | File | SHA-256 |
 |---|---|
 | `Gamekite5-0.apk` | `5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916` |
-| `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` | `bd8a2fe35e33071cc8734aa02c2c43bcb4c4aaaf030cbaa00df6ce198e2650df` |
+| `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` | `ec3b84982087d2627f7844e4b777eec150e3323b1f581d347aa8958297d1119c` |
 
 **How to verify** — Windows: `certutil -hashfile Gamekite5-0.apk SHA256` ·
 Mac/Linux: `shasum -a 256 Gamekite5-0.apk`
@@ -178,6 +178,18 @@ Built a game, app, or software with GameKite? Show it off on the
 2. Entries are reviewed (moderation keeps spam and copycat projects out).
 3. Approved entries are added to `docs/showcase.json` and appear on the wall.
 4. Comments and feedback: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
+
+## 🚫 Policy — no reverse engineering
+
+**GameKite does NOT reverse engineer anything, and will not include
+reverse-engineering features** — no decompiling, no cracking, no DRM or
+protection bypass, no extracting assets or code from other games or apps,
+and no recreating copyrighted content.
+
+GameKite builds **original** projects, and works on **your own** projects
+(that's what Project Doctor is for — repairing and modifying projects you
+own). "Like X" means mechanics and feel as inspiration only: original name,
+maps, art, UI, and music, every time.
 
 ## 💖 Support — Fuel the kite (donations coming soon)
 

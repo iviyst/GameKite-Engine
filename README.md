@@ -87,7 +87,8 @@ GameKite builds everything else.
   generate a matching set with a license table for every piece.
 - ⚡ **Electrifying UI overhaul** — Companion 5.0 gets a
   full electrifying UI overhaul, sharper and faster on your phone.
-- 📦 Engine zip: `GameKite_Engine_v5.2_Tabbed_UI.zip` (see
+- 🧠 **GAMEKITE-BRAIN.md (5.3)** — one-file digest the AI reads completely first on "Initiate GameKite": protocol, interview, stages, rules, skills, blueprints, routing.
+- 📦 Engine zip: `GameKite_Engine_v5.3_Brain.zip` (see
   integrity checksums below).
 
 ### 🖥️ Windows / PC version coming soon
@@ -151,7 +152,7 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 | File | SHA-256 |
 |---|---|
 | `Gamekite5-1.apk` | `5bb89a2b3ad257492e64b3ac67ef505ae3ca69c8999dd75d88a02632d8d885cd` |
-| `GameKite_Engine_v5.2_Tabbed_UI.zip` | `65d5677a809cc7b71c791bfd384f726b2a4e2568bec6862026e3a9237f15a6e3` |
+| `GameKite_Engine_v5.3_Brain.zip` | `ac2853e19ac0789795fc06f79991d1e682f645eef29bff7d4aa77cd2519c1be1` |
 
 **How to verify** — Windows: `certutil -hashfile Gamekite5-1.apk SHA256` ·
 Mac/Linux: `shasum -a 256 Gamekite5-1.apk`

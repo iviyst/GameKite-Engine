@@ -1,9 +1,9 @@
 {
-  "engine": "5.2.0",
+  "engine": "5.3.0",
   "companion": "5.1",
   "companionCode": 51,
   "apk": "Gamekite5-1.apk",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "Tabbed Companion UI: Home, Build wizard, Plan, Skills, AI Apps, Videos \u2014 selections persist across tabs",
+  "notes": "GAMEKITE-BRAIN.md: one-file digest the AI reads completely first on Initiate GameKite \u2014 protocol, interview, stages, rules, skills, blueprints",
   "released": "2026-12-17"
 }

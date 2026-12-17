@@ -2,4 +2,4 @@
 # Official source only: https://github.com/iviyst/GameKite-Engine
 #                       https://iviyst.github.io/GameKite-Engine/
 5bb89a2b3ad257492e64b3ac67ef505ae3ca69c8999dd75d88a02632d8d885cd  Gamekite5-1.apk
-65d5677a809cc7b71c791bfd384f726b2a4e2568bec6862026e3a9237f15a6e3  GameKite_Engine_v5.2_Tabbed_UI.zip
+ac2853e19ac0789795fc06f79991d1e682f645eef29bff7d4aa77cd2519c1be1  GameKite_Engine_v5.3_Brain.zip

@@ -150,6 +150,11 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 **How to verify** — Windows: `certutil -hashfile Gamekite5-0.apk SHA256` ·
 Mac/Linux: `shasum -a 256 Gamekite5-0.apk`
 
+**[🛡️ VirusTotal: 0/66 — no security vendors flagged this file](https://www.virustotal.com/gui/file/5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916)**
+(`Gamekite5-0.apk`, scanned 2026-12-17). The engine zip is not uploaded to
+VirusTotal to protect the private source — its SHA-256 above is published so
+anyone can verify their copy byte-for-byte.
+
 The Android app is signed, and Android refuses updates whose signature
 doesn't match the installed app's certificate — a tampered APK can't silently
 replace your real GameKite. **If a hash differs, the file was modified or

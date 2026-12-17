@@ -156,12 +156,19 @@ background:linear-gradient(160deg,rgba(20,42,72,.85),rgba(8,18,34,.92));color:va
 .homeCard small{display:block;color:var(--mut);font-weight:600;font-size:12px;margin-top:3px}
 .ringWrap{display:flex;gap:14px;align-items:center}
 .ringWrap svg{flex:0 0 auto;filter:drop-shadow(0 0 12px rgba(0,230,154,.45))}
+
+/* === 5.4 fixes: 7 tabs one row + section heading no overlap === */
+#gkTabs{grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;padding:5px 4px}
+#gkTabs button{min-width:0;min-height:52px;padding:5px 0 3px;font-size:9px;letter-spacing:0;white-space:nowrap;overflow:hidden}
+#gkTabs button .tic{font-size:18px}
+.sec>h2{position:static;margin:0 0 10px;padding:0;background:none;border:none;clip-path:none}
+.tabpane .sec:first-child{margin-top:14px}
 </style></head><body>
 <div class="hud">
 <div class="sys">SYS_OK // LOCAL MCP</div>
 <header style="display:block;text-align:center">
 <img src="logo.png" alt="GameKite" style="width:92%;max-width:520px;height:auto;display:block;margin:2px auto 4px;filter:drop-shadow(0 0 14px rgba(0,220,255,.45))">
-<div class="tag">AI-POWERED CREATION ENGINE • ONE STAGE AT A TIME <span class="ver">v5.3</span><br>STAGE: 01 // INITIALIZE</div>
+<div class="tag">AI-POWERED CREATION ENGINE • ONE STAGE AT A TIME <span class="ver">v5.4</span><br>STAGE: 01 // INITIALIZE</div>
 </header>
 <div id="gkSteps"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
 <div id="iosBanner" style="display:none;margin:8px 0;padding:12px;border:1px solid rgba(0,230,154,.55);border-radius:14px;background:rgba(0,40,30,.55);font-size:14px"></div>
@@ -280,8 +287,8 @@ stroke-dasharray="238.8" stroke-dashoffset="238.8" transform="rotate(-90 46 46)"
 
 <div class="sec"><h2><b>09</b> / VIDEOS</h2>
 <div class="grid2">
-<button class="plat" onclick="playVideo('intro')">▶ INTRO VIDEO<br><small style="color:var(--mut)">What GameKite can do</small></button>
-<button class="plat" onclick="playVideo('tutorial')">▶ TUTORIAL VIDEO<br><small style="color:var(--mut)">How to build, step by step</small></button>
+<button class="plat" onclick="playVideo('intro')">▶ INTRO — CINEMATIC<br><small style="color:var(--mut)">The epic trailer cut</small></button>
+<button class="plat" onclick="playVideo('tutorial')">▶ TUTORIAL — CINEMATIC<br><small style="color:var(--mut)">Every step, movie style</small></button>
 </div>
 <div id="videoWrap" style="display:none;margin-top:10px">
 <video id="player" controls preload="none" playsinline style="width:100%;border-radius:12px;border:1px solid var(--line);background:#000"></video>
@@ -638,7 +645,7 @@ function closeVideo(){
 }
 
 // ---- UPDATE CHECK (official manifest on GitHub Pages) ----
-const GK_VERSION={companion:"5.3",code:53};
+const GK_VERSION={companion:"5.4",code:54};
 const GK_MANIFEST="https://iviyst.github.io/GameKite-Engine/version.json";
 function gkUpdateDecision(manifest,myCode){
   if(!manifest||typeof manifest.companionCode!=="number")return{state:"unknown"};
@@ -736,7 +743,7 @@ function scanCleanup(manual){
   +gkCleanupFiles.map(f=>'<div class="stage"><b>'+esc(f.name)+'</b><div class="sub">'
     +gkFmtMB(f.size||0)+(f.modified?' · '+new Date(f.modified).toLocaleDateString():'')
     +' · '+esc(f.source||'Downloads')+'</div></div>').join('')
-  +'<p class="sub">Current versions (Companion 5.3 / Engine 5.5) are never listed or deleted.</p>'
+  +'<p class="sub">Current versions (Companion 5.4 / Engine 5.6) are never listed or deleted.</p>'
   +'<div class="sbtns"><button onclick="confirmCleanup()">🗑 Delete these '+gkCleanupFiles.length+' file(s)</button>'
   +'<button onclick="scanCleanup(true)">Rescan</button>'
   +(r.folderGranted?'':'<button onclick="askGrantFolder()">Grant Downloads folder (find more)</button>')

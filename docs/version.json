@@ -1,9 +1,9 @@
 {
-  "engine": "5.5.0",
-  "companion": "5.3",
-  "companionCode": 53,
-  "apk": "Gamekite5-3.apk",
+  "engine": "5.6.0",
+  "companion": "5.4",
+  "companionCode": 54,
+  "apk": "Gamekite5-4.apk",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "KITE FESTIVAL: many kites, one sky \u2014 split your project across multiple AIs with roles, hub coordination, daisy-chain/parallel work, quota failover and token spreading",
+  "notes": "Cinematic films: new epic Intro/Tutorial/Ad with KITE FESTIVAL climax + poster finale; Companion 5.4 tab-bar + heading fixes",
   "released": "2026-12-17"
 }

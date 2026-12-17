@@ -14,11 +14,17 @@ builds and verifies one stage at a time. No giant sloppy prompt.
 
 > Upload the engine to any AI chat and type: **`Initiate GameKite`**
 
-🌐 **Website:** https://iviyst.github.io/GameKite-Engine/ · 📱 **iPhone/iPad web app:**
+🌐 **Website:** https://iviyst.github.io/GameKite-Engine/ —
+[Features](https://iviyst.github.io/GameKite-Engine/features.html) ·
+[Watch](https://iviyst.github.io/GameKite-Engine/watch.html) ·
+[Showcase](https://iviyst.github.io/GameKite-Engine/showcase.html) ·
+[Download](https://iviyst.github.io/GameKite-Engine/download.html) ·
+[About](https://iviyst.github.io/GameKite-Engine/about.html) ·
+[Support](https://iviyst.github.io/GameKite-Engine/support.html) · 📱 **iPhone/iPad web app:**
 https://iviyst.github.io/GameKite-Engine/app/ — open in Safari, Share →
 Add to Home Screen.
 
-📸 **Screenshots:** see the [website gallery](https://iviyst.github.io/GameKite-Engine/#screenshots) — emulated UI renders of the real Companion screens.
+📸 **Screenshots:** see the [website gallery](https://iviyst.github.io/GameKite-Engine/features.html#screens) — emulated UI renders of the real Companion screens.
 <p align="center"><i>Emulated UI renders of the real Companion screens.</i></p>
 
 ## 🪁 Share GameKite
@@ -168,14 +174,14 @@ Engine source is private; this repo hosts the website, iOS web app, and docs.
 ## 🎬 Watch the ad
 
 The GameKite advertisement — glitch, code rain, game mockups and
-stage-flipping AutoPilot: **https://iviyst.github.io/GameKite-Engine/#ad**
+stage-flipping AutoPilot: **https://iviyst.github.io/GameKite-Engine/watch.html**
 (downloadable MP4 from the Release assets). Share it anywhere —
 the page has pre-written share buttons.
 
 ## 🪁 Community Showcase
 
 Built a game, app, or software with GameKite? Show it off on the
-[showcase wall](https://iviyst.github.io/GameKite-Engine/#showcase):
+[showcase wall](https://iviyst.github.io/GameKite-Engine/showcase.html):
 
 1. [Submit your project](https://github.com/iviyst/GameKite-Engine/issues/new?template=showcase.yml)
    — name, type (game/app/software), link, screenshot or video,
@@ -213,7 +219,7 @@ https://github.com/iviyst/GameKite-Engine
 skills, Companion updates), videos (ads, tutorials, showcase films), hosting
 (site, web app, downloads), and the upcoming Windows version (then Mac &
 Linux). Supporters will be celebrated on a public **thank-you wall** on the
-[website](https://iviyst.github.io/GameKite-Engine/#support). Thank you for
+[website](https://iviyst.github.io/GameKite-Engine/support.html). Thank you for
 even considering it. 🙏
 
 ## 🏢 Contact / Business — sponsor, license, partner, or buyout

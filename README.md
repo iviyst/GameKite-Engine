@@ -85,9 +85,9 @@ GameKite builds everything else.
   or optimize in verified stages without breaking saves or working features.
 - 🎨 **Asset Studio** — style-locked asset sets: preview, approve, then
   generate a matching set with a license table for every piece.
-- ⚡ **Electrifying UI overhaul** — Companion 5.0 (`Gamekite5-0.apk`) gets a
+- ⚡ **Electrifying UI overhaul** — Companion 5.0 gets a
   full electrifying UI overhaul, sharper and faster on your phone.
-- 📦 Engine zip: `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` (see
+- 📦 Engine zip: `GameKite_Engine_v5.2_Tabbed_UI.zip` (see
   integrity checksums below).
 
 ### 🖥️ Windows / PC version coming soon
@@ -125,7 +125,7 @@ zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Quick start
 
-1. **Android:** install `Gamekite5-0.apk` from
+1. **Android:** install `Gamekite5-1.apk` from
    [Releases](https://github.com/iviyst/GameKite-Engine/releases), open it,
    build your plan, tap AutoPilot / Share to AI.
 2. **iPhone/iPad:** install the [web app](https://iviyst.github.io/GameKite-Engine/app/)
@@ -150,14 +150,14 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 
 | File | SHA-256 |
 |---|---|
-| `Gamekite5-0.apk` | `5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916` |
-| `GameKite_Engine_v5.1_Skills_Doctor_Assets.zip` | `ec3b84982087d2627f7844e4b777eec150e3323b1f581d347aa8958297d1119c` |
+| `Gamekite5-1.apk` | `5bb89a2b3ad257492e64b3ac67ef505ae3ca69c8999dd75d88a02632d8d885cd` |
+| `GameKite_Engine_v5.2_Tabbed_UI.zip` | `65d5677a809cc7b71c791bfd384f726b2a4e2568bec6862026e3a9237f15a6e3` |
 
-**How to verify** — Windows: `certutil -hashfile Gamekite5-0.apk SHA256` ·
-Mac/Linux: `shasum -a 256 Gamekite5-0.apk`
+**How to verify** — Windows: `certutil -hashfile Gamekite5-1.apk SHA256` ·
+Mac/Linux: `shasum -a 256 Gamekite5-1.apk`
 
-**[🛡️ VirusTotal: 0/66 — no security vendors flagged this file](https://www.virustotal.com/gui/file/5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916)**
-(`Gamekite5-0.apk`, scanned 2026-12-17). The engine zip is not uploaded to
+**[🛡️ VirusTotal (previous APK Gamekite5-0.apk): 0/66 — no security vendors flagged it](https://www.virustotal.com/gui/file/5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916)**
+(`Gamekite5-0.apk`, scanned 2026-12-17; new `Gamekite5-1.apk` scan pending — not yet scanned, same signing key). The engine zip is not uploaded to
 VirusTotal to protect the private source — its SHA-256 above is published so
 anyone can verify their copy byte-for-byte.
 

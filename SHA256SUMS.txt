@@ -1,5 +1,5 @@
 # GameKite official SHA-256 checksums
 # Official source only: https://github.com/iviyst/GameKite-Engine
 #                       https://iviyst.github.io/GameKite-Engine/
-5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916  Gamekite5-0.apk
-ec3b84982087d2627f7844e4b777eec150e3323b1f581d347aa8958297d1119c  GameKite_Engine_v5.1_Skills_Doctor_Assets.zip
+5bb89a2b3ad257492e64b3ac67ef505ae3ca69c8999dd75d88a02632d8d885cd  Gamekite5-1.apk
+65d5677a809cc7b71c791bfd384f726b2a4e2568bec6862026e3a9237f15a6e3  GameKite_Engine_v5.2_Tabbed_UI.zip

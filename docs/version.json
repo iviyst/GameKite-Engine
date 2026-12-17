@@ -1,9 +1,9 @@
 {
-  "engine": "5.1.0",
-  "companion": "5.0",
-  "companionCode": 50,
-  "apk": "Gamekite5-0.apk",
+  "engine": "5.2.0",
+  "companion": "5.1",
+  "companionCode": 51,
+  "apk": "Gamekite5-1.apk",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "Skills Catalog (8 packs + 60 built-ins, no API keys), Project Doctor repair/modify existing projects, Asset Studio, electrifying UI overhaul",
+  "notes": "Tabbed Companion UI: Home, Build wizard, Plan, Skills, AI Apps, Videos \u2014 selections persist across tabs",
   "released": "2026-12-17"
 }

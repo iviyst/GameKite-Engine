@@ -179,3 +179,37 @@ Built a game, app, or software with GameKite? Show it off on the
 3. Approved entries are added to `docs/showcase.json` and appear on the wall.
 4. Comments and feedback: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
 
+## 💖 Support — Fuel the kite
+
+GameKite is free, built by one person, and kept flying by the people who use
+it. If GameKite helped you ship something, a donation is the ultimate
+thank-you:
+
+- 💖 **GitHub Sponsors:** https://github.com/sponsors/iviyst
+  *(being switched on by Chris — if the page isn't live yet, check back soon)*
+- ☕ Ko-fi — coming soon
+- 🧋 Buy Me a Coffee — coming soon
+- 💳 PayPal — coming soon
+
+**What donations fund:** development (engine features, blueprints, skills,
+Companion updates), videos (ads, tutorials, showcase films), hosting (site,
+web app, downloads), and the upcoming Windows version (then Mac & Linux).
+
+Supporters will be celebrated on a public **thank-you wall** on the
+[website](https://iviyst.github.io/GameKite-Engine/#support) — your name or
+handle flying with the kite. Every contribution earns its place. Thank you. 🙏
+
+## 🏢 Contact / Business — licensing, partnership, or buyout
+
+Companies interested in **licensing** GameKite, a **partnership**, or a
+**total buyout / acquisition**:
+
+1. Open a [business inquiry](https://github.com/iviyst/GameKite-Engine/issues/new?template=business-inquiry.yml)
+   (company, contact, interest type: license / partnership / buyout / other,
+   message).
+2. ⚠️ That form opens a **public** issue — no confidential terms, valuations,
+   or private contact details, please. Chris replies with a private channel.
+3. General questions: [GitHub Discussions](https://github.com/iviyst/GameKite-Engine/discussions).
+
+GameKite is run by one person, so please allow a few days for a reply.
+Serious licensing, partnership, and buyout inquiries get priority.

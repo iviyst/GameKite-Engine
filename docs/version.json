@@ -1,9 +1,18 @@
 {
-  "engine": "5.6.0",
-  "companion": "5.4",
-  "companionCode": 54,
-  "apk": "Gamekite5-4.apk",
+  "engine": "5.7.0",
+  "companion": "5.5",
+  "companionCode": 55,
+  "apk": "Gamekite5-5.apk",
+  "apkUrl": "https://github.com/iviyst/GameKite-Engine/releases/latest/download/Gamekite5-5.apk",
+  "apkSha256": "c53ab49c1a4720f76c2f1677f7a74fa277a18b6622a912595d531ebfad550fa1",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "Cinematic films: new epic Intro/Tutorial/Ad with KITE FESTIVAL climax + poster finale; Companion 5.4 tab-bar + heading fixes",
+  "notes": "Unified MCP Gateway + in-app updates with What's New, progress bar and verified install-over",
+  "whatsNew": [
+    "🔌 Unified MCP Gateway: one AI connection, universal tools translated for Godot/Roblox/Unity/Unreal/Web",
+    "⬇️ In-app updates: What's New FAQ, download progress bar, SHA-256 verification before install",
+    "💾 Update installs over the old version — plans, settings and created projects preserved",
+    "🧹 Post-update cleanup prompt for old downloads",
+    "🎪 KITE FESTIVAL agents share the single gateway — less lag, less contention"
+  ],
   "released": "2026-12-17"
 }

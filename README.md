@@ -3,7 +3,7 @@
 <p align="center"><b>Describe it. Stage it. Ship it.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-5.8-00dcff">
+<img alt="Version" src="https://img.shields.io/badge/version-5.9-00dcff">
 <img alt="Platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20Mac%20%C2%B7%20Linux%20%C2%B7%20Web-00e69a">
 <img alt="Free tools" src="https://img.shields.io/badge/free%20%26%20open--source%20tools-ffb900">
 </p>
@@ -90,7 +90,7 @@ GameKite builds everything else.
 - 🧠 **GAMEKITE-BRAIN.md (5.3)** — one-file digest the AI reads completely first on "Initiate GameKite": protocol, interview, stages, rules, skills, blueprints, routing.
 - 🧹 **Old-download cleanup (5.4)** — Companion 5.2 finds older GameKite APKs/engine zips in Downloads on startup and offers confirm-first deletion; current versions never touched.
 - 🪁 **KITE FESTIVAL (5.5)** — many kites, one sky: split your project across multiple AIs (ChatGPT, Claude, Freebuff, Muse, Codex, Gemini…) with roles, hub coordination, daisy-chain/parallel work, quota failover and token spreading.
-- 📦 Engine zip: `GameKite_Engine_v5.7_Gateway_Updates.zip` (see
+- 📦 Engine zip: `GameKite_Engine_v5.9_Idle_Protocol.zip` (see
   integrity checksums below).
 
 ### 🖥️ Windows / PC version coming soon
@@ -128,7 +128,7 @@ zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Quick start
 
-1. **Android:** install `Gamekite5-5.apk` from
+1. **Android:** install `Gamekite5-7.apk` from
    [Releases](https://github.com/iviyst/GameKite-Engine/releases), open it,
    build your plan, tap AutoPilot / Share to AI.
 2. **iPhone/iPad:** install the [web app](https://iviyst.github.io/GameKite-Engine/app/)
@@ -153,14 +153,15 @@ Anywhere else is not us. Verify downloads against these SHA-256 checksums
 
 | File | SHA-256 |
 |---|---|
-| `Gamekite5-5.apk` | `c53ab49c1a4720f76c2f1677f7a74fa277a18b6622a912595d531ebfad550fa1` |
-| `GameKite_Engine_v5.7_Gateway_Updates.zip` | `95ecaa59b350c999c1b5ab6f3c8dd67fa16434f69bd26bad84446fae2fb0ab7f` |
+| `Gamekite5-7.apk` | `3d1c9b239ed8940a3353cd92e581880810d106f349f9be7cb562fff4ad42cde0` |
+| `GameKite_Engine_v5.9_Idle_Protocol.zip` | `9c545afe43b5f454789f732b97544be5fc672d923fd145554e757d274dccc9f6` |
+| `GameKite_Engine_v5.9_CHAT.zip` | `eda9f3c21af3cd8d2b665e5168c003159b5b79b0e072d13788f3d96494c369a7` |
 
-**How to verify** — Windows: `certutil -hashfile Gamekite5-5.apk SHA256` ·
-Mac/Linux: `shasum -a 256 Gamekite5-5.apk`
+**How to verify** — Windows: `certutil -hashfile Gamekite5-7.apk SHA256` ·
+Mac/Linux: `shasum -a 256 Gamekite5-7.apk`
 
 **[🛡️ VirusTotal (previous APK Gamekite5-0.apk): 0/66 — no security vendors flagged it](https://www.virustotal.com/gui/file/5e0df00b3158bbb1b80622784fdf811c2a9b8142ec70a5cf10bef974a4307916)**
-(`Gamekite5-0.apk`, scanned 2026-12-17; new `Gamekite5-5.apk` scan pending — not yet scanned, same signing key). The engine zip is not uploaded to
+(`Gamekite5-0.apk`, scanned 2026-12-17; new `Gamekite5-7.apk` scan pending — not yet scanned, same signing key). The engine zip is not uploaded to
 VirusTotal to protect the private source — its SHA-256 above is published so
 anyone can verify their copy byte-for-byte.
 

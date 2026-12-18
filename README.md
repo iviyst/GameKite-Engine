@@ -128,8 +128,12 @@ zip with any AI chat (`Initiate GameKite`) or the web app in a desktop browser.
 
 ## Quick start
 
-1. **Android:** install `Gamekite5-7.apk` from
-   [Releases](https://github.com/iviyst/GameKite-Engine/releases), open it,
+> ⏸ **Downloads temporarily on hold** — we're fixing connection issues
+> between the apps and AI clients. Existing installs keep working;
+> downloads return shortly.
+
+1. **Android:** install `Gamekite5-7.apk` from Releases (on hold — see the
+   notice above), open it,
    build your plan, tap AutoPilot / Share to AI.
 2. **iPhone/iPad:** install the [web app](https://iviyst.github.io/GameKite-Engine/app/)
    (Share → Add to Home Screen). Share flow runs the whole pipeline; Apple
@@ -168,7 +172,7 @@ anyone can verify their copy byte-for-byte.
 The Android app is signed, and Android refuses updates whose signature
 doesn't match the installed app's certificate — a tampered APK can't silently
 replace your real GameKite. **If a hash differs, the file was modified or
-isn't official: delete it and download again from the links above.**
+isn't official: delete it and wait for official downloads to resume.**
 
 ## License
 

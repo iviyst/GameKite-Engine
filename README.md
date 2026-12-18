@@ -3,7 +3,7 @@
 <p align="center"><b>Describe it. Stage it. Ship it.</b></p>
 
 <p align="center">
-<img alt="Version" src="https://img.shields.io/badge/version-5.7-00dcff">
+<img alt="Version" src="https://img.shields.io/badge/version-5.8-00dcff">
 <img alt="Platforms" src="https://img.shields.io/badge/Android%20%C2%B7%20iOS%20%C2%B7%20Windows%20%C2%B7%20Mac%20%C2%B7%20Linux%20%C2%B7%20Web-00e69a">
 <img alt="Free tools" src="https://img.shields.io/badge/free%20%26%20open--source%20tools-ffb900">
 </p>

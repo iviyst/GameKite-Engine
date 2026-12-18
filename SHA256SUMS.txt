@@ -2,4 +2,5 @@
 # Verify downloads only from https://iviyst.github.io/GameKite-Engine/download.html
 
 c53ab49c1a4720f76c2f1677f7a74fa277a18b6622a912595d531ebfad550fa1  Gamekite5-5.apk
-95ecaa59b350c999c1b5ab6f3c8dd67fa16434f69bd26bad84446fae2fb0ab7f  GameKite_Engine_v5.7_Gateway_Updates.zip
+2a9809ea33898bdd81f13be07f4e5c35488a3a0aa935ece66ab3a1e41f00a88d  GameKite_Engine_v5.8_Idle_Protocol.zip
+2753ab87950333aaa242c72acf56b9609e79c3cb259ee06abbfc1a68d9d73053  GameKite_Engine_v5.8_CHAT.zip

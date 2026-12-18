@@ -1,18 +1,24 @@
 {
-  "engine": "5.7.0",
+  "engine": "5.8.0",
   "companion": "5.5",
   "companionCode": 55,
   "apk": "Gamekite5-5.apk",
   "apkUrl": "https://github.com/iviyst/GameKite-Engine/releases/latest/download/Gamekite5-5.apk",
   "apkSha256": "c53ab49c1a4720f76c2f1677f7a74fa277a18b6622a912595d531ebfad550fa1",
   "download": "https://iviyst.github.io/GameKite-Engine/download.html",
-  "notes": "Unified MCP Gateway + in-app updates with What's New, progress bar and verified install-over",
+  "notes": "Engine 5.8 Idle Protocol: Initiate GameKite now connects your AI and waits idle for your Start instruction — no more auto-building. Plus a slim Chat Edition zip (10 MB) that fits AI-chat upload limits.",
   "whatsNew": [
+    "🛑 Engine 5.8 — Idle Protocol: \"Initiate GameKite\" connects your AI, shows it idle in the hub, and waits for YOUR Start — it never starts building on its own",
+    "💬 New Chat Edition engine zip (10 MB, no videos/APK inside) fits the 25 MB upload limit of AI chats",
     "🔌 Unified MCP Gateway: one AI connection, universal tools translated for Godot/Roblox/Unity/Unreal/Web",
     "⬇️ In-app updates: What's New FAQ, download progress bar, SHA-256 verification before install",
     "💾 Update installs over the old version — plans, settings and created projects preserved",
     "🧹 Post-update cleanup prompt for old downloads",
     "🎪 KITE FESTIVAL agents share the single gateway — less lag, less contention"
   ],
-  "released": "2026-12-17"
+  "released": "2026-12-17",
+  "engineZip": "GameKite_Engine_v5.8_Idle_Protocol.zip",
+  "engineSha256": "2a9809ea33898bdd81f13be07f4e5c35488a3a0aa935ece66ab3a1e41f00a88d",
+  "engineChatZip": "GameKite_Engine_v5.8_CHAT.zip",
+  "engineChatSha256": "2753ab87950333aaa242c72acf56b9609e79c3cb259ee06abbfc1a68d9d73053"
 }

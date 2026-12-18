@@ -125,9 +125,10 @@ footer .foot-links a{margin:0 8px}
     versions, keeps your plan. Grab it from the
     <a href="https://github.com/iviyst/GameKite-Engine/releases" style="color:var(--cyan)">GitHub Releases</a>
     page (APK + full engine zip with intro/tutorial videos inside).</p>
-    <p><b>Engine 5.7 — Gateway + Updates:</b> <code class="inline">GameKite_Engine_v5.7_Gateway_Updates.zip</code> — KITE FESTIVAL multi-AI collaboration, Tabbed Companion UI, Skills Catalog, Project Doctor, and Asset Studio inside. Clone or download this repo, or take the release zip. Then upload it to your
+    <p><b>Engine 5.8 — Idle Protocol:</b> <code class="inline">GameKite_Engine_v5.8_Idle_Protocol.zip</code> — KITE FESTIVAL multi-AI collaboration, Tabbed Companion UI, Skills Catalog, Project Doctor, and Asset Studio inside. Clone or download this repo, or take the release zip. Then upload it to your
     AI chat and type <code class="inline">Initiate GameKite</code>.</p>
-    <p>🔌 <b>New in 5.7 — Unified MCP Gateway + In-App Updates:</b> one AI connection translated for Godot/Roblox/Unity/Unreal/Web; Companion 5.5 updates in-app with What's New, progress bar, SHA-256 verification and data-preserving install-over. 🎬 <b>5.6 — Cinematic films:</b> epic Intro/Tutorial/Ad with KITE FESTIVAL climax + poster finale; Companion 5.4 fixes the 7-tab bar and heading overlap. 🪁 <b>5.5 — KITE FESTIVAL:</b> many kites, one sky. Companion 5.3 splits your project across multiple AIs with roles, hub coordination, daisy-chain/parallel work, quota failover and token spreading. Plus old-download cleanup (5.4) and GAMEKITE-BRAIN.md (5.3).</p>
+    <p><b>Chat Edition (10 MB):</b> <code class="inline">GameKite_Engine_v5.8_CHAT.zip</code> — the same engine without the videos/APK inside, sized to fit the 25 MB upload limit of AI chats. Get it from the win-v1.0.7 release assets.</p>
+    <p>🛑 <b>New in 5.8 — Idle Protocol:</b> "Initiate GameKite" now only loads the engine, connects your AI to the hub and waits <b>idle</b> — nothing builds until you press Start (or Start ALL) or tell the AI to begin. 🔌 <b>5.7 — Unified MCP Gateway + In-App Updates:</b> one AI connection translated for Godot/Roblox/Unity/Unreal/Web; Companion 5.5 updates in-app with What's New, progress bar, SHA-256 verification and data-preserving install-over. 🎬 <b>5.6 — Cinematic films:</b> epic Intro/Tutorial/Ad with KITE FESTIVAL climax + poster finale; Companion 5.4 fixes the 7-tab bar and heading overlap. 🪁 <b>5.5 — KITE FESTIVAL:</b> many kites, one sky. Companion 5.3 splits your project across multiple AIs with roles, hub coordination, daisy-chain/parallel work, quota failover and token spreading. Plus old-download cleanup (5.4) and GAMEKITE-BRAIN.md (5.3).</p>
     <p><b>Desktop:</b> <code class="inline">npm install &amp;&amp; npm run create</code> runs the same
     interview in your terminal for any engine or framework.</p>
   </div>
@@ -143,7 +144,8 @@ footer .foot-links a{margin:0 8px}
  (also in <code class="inline">SHA256SUMS.txt</code> in the repo):</p>
  <div class="panel">
   <p><b>Gamekite5-5.apk</b><br><code class="inline" style="word-break:break-all">c53ab49c1a4720f76c2f1677f7a74fa277a18b6622a912595d531ebfad550fa1</code></p>
-  <p><b>GameKite_Engine_v5.7_Gateway_Updates.zip</b><br><code class="inline" style="word-break:break-all">95ecaa59b350c999c1b5ab6f3c8dd67fa16434f69bd26bad84446fae2fb0ab7f</code></p>
+  <p><b>GameKite_Engine_v5.8_Idle_Protocol.zip</b><br><code class="inline" style="word-break:break-all">2a9809ea33898bdd81f13be07f4e5c35488a3a0aa935ece66ab3a1e41f00a88d</code></p>
+  <p><b>GameKite_Engine_v5.8_CHAT.zip</b> (Chat Edition, 10 MB)<br><code class="inline" style="word-break:break-all">2753ab87950333aaa242c72acf56b9609e79c3cb259ee06abbfc1a68d9d73053</code></p>
   <p><b>How to verify:</b><br>
   Windows: <code class="inline">certutil -hashfile Gamekite5-5.apk SHA256</code><br>
   Mac / Linux: <code class="inline">shasum -a 256 Gamekite5-5.apk</code></p>
@@ -174,7 +176,7 @@ footer .foot-links a{margin:0 8px}
 <section id="version" class="reveal">
  <h2><span class="k">Updates</span>Current version</h2>
  <div class="panel">
-  <p id="gkVersion">Engine <b>5.7.0</b> · Companion <b>5.5</b> (<code class="inline">Gamekite5-5.apk</code>)</p>
+  <p id="gkVersion">Engine <b>5.8.0</b> · Companion <b>5.5</b> (<code class="inline">Gamekite5-5.apk</code>)</p>
   <p>GameKite checks for updates automatically: the Companion and web app check on open
   (or tap <b>Check for updates</b>), and your AI checks the official manifest when you type
   <code class="inline">Initiate GameKite</code>. Manifest:

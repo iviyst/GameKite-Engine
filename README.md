@@ -175,7 +175,7 @@ isn't official: delete it and download again from the links above.**
 Proprietary — © 2026 Chris (iviyst). All rights reserved. See [LICENSE](LICENSE).
 Engine source is private; this repo hosts the website, iOS web app, and docs.
 
-## 🎬 Watch the ad
+## 🎬 Watch the trailer — REVOLUTION
 
 The GameKite advertisement — glitch, code rain, game mockups and
 stage-flipping AutoPilot: **https://iviyst.github.io/GameKite-Engine/watch.html**
